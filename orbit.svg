@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title">
+<title id="title">Ethan Pelonio — Student developer</title>
+<defs>
+<radialGradient id="sky" cx="79%" cy="55%" r="60%"><stop stop-color="#522392"/><stop offset=".52" stop-color="#21133e"/><stop offset="1" stop-color="#0c0b19"/></radialGradient>
+<radialGradient id="moon" cx=".3" cy=".2" r=".8"><stop stop-color="#fff"/><stop offset=".23" stop-color="#c4a5ff"/><stop offset=".58" stop-color="#7748df"/><stop offset=".92" stop-color="#211443"/><stop offset="1" stop-color="#885ee7"/></radialGradient>
+<style>@keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin 26s linear infinite}@media(prefers-reduced-motion:reduce){.spin{animation:none}}</style>
+</defs>
+<rect width="960" height="248" rx="22" fill="url(#sky)"/>
+<g font-family="Verdana, sans-serif"><text x="50" y="119" font-size="62" letter-spacing="-3" font-weight="700" fill="#faf8ff">Ethan Pelonio</text><text x="54" y="166" fill="#c3a2ff" letter-spacing="5" font-size="18">STUDENT DEVELOPER</text></g>
+<g transform="translate(754 124) rotate(-21)">
+<g fill="none" stroke="#c9b3ff"><ellipse rx="174" ry="49" opacity=".55"/><ellipse rx="146" ry="38" opacity=".28"/><circle r="103" stroke-dasharray="2 8" opacity=".55"/></g>
+<circle r="79" fill="url(#moon)"/>
+<path d="M-174 0A174 49 0 0 0 174 0" stroke="#e3daff" stroke-width="2" fill="none"/>
+<g class="spin" fill="#fff"><circle cx="103" r="5"/><circle cx="-103" r="3"/><circle cy="-103" r="2"/></g></g>
+</svg>
